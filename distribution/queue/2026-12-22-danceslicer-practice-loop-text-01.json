@@ -1,8 +1,8 @@
 {
   "schema": "lifetolife.distribution-job.v1",
   "job_id": "danceslicer-20261222-practice-loop-text-01",
-  "status": "ready",
-  "approval": "publish",
+  "status": "hold",
+  "approval": "hold",
   "publication": {
     "publication_id": "danceslicer_20261222_practice_loop",
     "pipeline_state": "APPROVED_TO_PUBLISH",
@@ -94,5 +94,6 @@
       "id": 16,
       "url": "https://lifetolifeglobal.wordpress.com/2026/12/22/dance-practice-app-loop-slow-down-choreography-danceslicer/"
     }
-  }
+  },
+  "hold_reason": "Automatic trigger cannot fetch GitHub queue (HTTP 403); direct official API path pending, hold prevents duplicate publication."
 }
