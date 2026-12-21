@@ -1,0 +1,98 @@
+{
+  "schema": "lifetolife.distribution-job.v1",
+  "job_id": "danceslicer-20261222-practice-loop-text-01",
+  "status": "ready",
+  "approval": "publish",
+  "publication": {
+    "publication_id": "danceslicer_20261222_practice_loop",
+    "pipeline_state": "APPROVED_TO_PUBLISH",
+    "source_final": true,
+    "targets_defined": true,
+    "platform_transformed": true,
+    "discovery_optimized": true,
+    "media_ready": true,
+    "qa_passed": true,
+    "scope": "Text-only five-channel partial job; WordPress already published; YouTube and Instagram deferred pending original approved video.",
+    "media_requirement": "not_required"
+  },
+  "source": {
+    "title": "Dance Practice App: Loop and Slow Down Choreography | DanceSlicer",
+    "canonical_url": "https://lifetolifeglobal.wordpress.com/2026/12/22/dance-practice-app-loop-slow-down-choreography-danceslicer/",
+    "campaign": "danceslicer_20261222_practice_loop",
+    "search_discovery_pass": "completed-2026-12-22",
+    "primary_intent": "dance practice app / line dance practice",
+    "secondary_intents": [
+      "loop dance video",
+      "slow down choreography",
+      "라인댄스 연습",
+      "안무 반복 재생"
+    ]
+  },
+  "auto_publish": {
+    "blogger": {
+      "type": "json",
+      "body": {
+        "title": "How to Practice Line Dance From Videos Without Rewinding Every Move",
+        "text": "When you are learning a new dance routine, try dividing the video into short sections instead of playing it from the beginning every time. DanceSlicer helps you create those practice sections from a local video or a supported YouTube link. Start with the difficult section, slow it down, loop it until the steps feel familiar, then move to the next one. Split and merge your sections when the routine changes.\n\nFor K-pop dance covers, the same approach works for transitions between moves.\n\n라인댄스를 배우는데 어려운 구간이 자꾸 헷갈린다면, 그 부분을 영상에서 나누고 반복하면서 내 속도로 익혀 보세요.\n\nDanceSlicer: Android 무료 설치 / free download https://play.google.com/store/apps/details?id=com.bomnara.lifetolife.danceslicer\niPhone·iPad 유료 다운로드 / one-time paid https://apps.apple.com/app/danceslicer/id6846426835\n\nDeveloped by Bomnara.",
+        "blogger_labels": [
+          "line dance practice",
+          "dance tutorials",
+          "choreography practice",
+          "DanceSlicer",
+          "라인댄스"
+        ]
+      }
+    },
+    "threads": {
+      "type": "json",
+      "body": {
+        "text": "춤 연습할 때마다 같은 동작을 찾느라 계속 되감는 사람 있나요? 🙋\n라인댄스를 연습하면서 필요해서 DanceSlicer를 만들었어요. 한 구간만 반복하고, 배속을 낮추고, 다음 동작으로 바로 이동할 수 있어요.\n\nStill rewinding the same dance move? Loop it, slow it down, then move on.\n\nAndroid 무료 / iPhone·iPad 유료\nhttps://lifetolifeglobal.wordpress.com/2026/12/22/dance-practice-app-loop-slow-down-choreography-danceslicer/?utm_source=threads&utm_medium=social&utm_campaign=danceslicer_20261222\n\n어떤 동작이 제일 반복 연습하기 어렵나요?"
+      }
+    },
+    "tumblr": {
+      "type": "json",
+      "body": {
+        "title": "Learning choreography one loop at a time",
+        "text": "A little practice routine:\n1. Pick the dance video you want to learn.\n2. Divide it into sections.\n3. Slow down the move you keep missing.\n4. Loop it, then move on when you’re ready.\n\nDanceSlicer was built for this kind of practice, whether you're learning line dance, K-pop choreography or another routine.\n\n안무 연습은 어려운 동작부터 한 구간씩. 되감기 대신 구간 반복으로 연습하세요.\n\nAndroid (free download): https://play.google.com/store/apps/details?id=com.bomnara.lifetolife.danceslicer\niPhone & iPad (paid): https://apps.apple.com/app/danceslicer/id6846426835",
+        "tumblr_tags": [
+          "dance practice",
+          "line dance",
+          "kpop dance",
+          "choreography",
+          "dance tutorial",
+          "dance cover",
+          "danceslicer",
+          "라인댄스"
+        ],
+        "tumblr_source_url": "https://lifetolifeglobal.wordpress.com/2026/12/22/dance-practice-app-loop-slow-down-choreography-danceslicer/?utm_source=tumblr&utm_medium=social&utm_campaign=danceslicer_20261222"
+      }
+    },
+    "bluesky": {
+      "type": "json",
+      "body": {
+        "text": "DanceSlicer: slow & loop dance videos for line dance and K-pop covers.\n라인댄스·안무 구간 반복 연습.\nAndroid free / iOS paid.\nhttps://lifetolifeglobal.wordpress.com/2026/12/22/dance-practice-app-loop-slow-down-choreography-danceslicer/?utm_source=bluesky&utm_medium=social&utm_campaign=danceslicer_20261222"
+      }
+    },
+    "facebook": {
+      "type": "json",
+      "body": {
+        "text": "라인댄스 영상으로 연습할 때 어려운 동작만 반복하고 싶은데, 매번 같은 위치를 찾아 되감으시나요?\n\n저도 그 불편함 때문에 DanceSlicer를 만들었어요.\n✔ 영상 구간 나누기\n✔ 원하는 동작만 반복\n✔ 재생 속도 조절\n✔ 이전·다음 구간으로 바로 이동\n\nLearn choreography one section at a time. Loop difficult moves and practice at your pace.\n\n안드로이드 무료 설치: https://play.google.com/store/apps/details?id=com.bomnara.lifetolife.danceslicer\n아이폰·아이패드 유료 다운로드: https://apps.apple.com/app/danceslicer/id6846426835\n\n#라인댄스 #안무연습 #LineDance #DancePractice"
+      }
+    }
+  },
+  "assisted_manual": {},
+  "deferred_auto_publish": {
+    "instagram": {
+      "reason": "New bilingual rights-cleared demo not rendered"
+    },
+    "youtube": {
+      "reason": "New bilingual rights-cleared demo not rendered"
+    }
+  },
+  "previously_published": {
+    "wordpress": {
+      "id": 16,
+      "url": "https://lifetolifeglobal.wordpress.com/2026/12/22/dance-practice-app-loop-slow-down-choreography-danceslicer/"
+    }
+  }
+}
